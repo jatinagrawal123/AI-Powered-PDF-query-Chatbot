@@ -1,0 +1,17 @@
+# streamlit
+# langchain
+# langchain-community
+# pymupdf
+# chromadb
+# sentence-transformers
+# python-dotenv
+# requests
+streamlit
+python-dotenv
+langchain
+langchain-community
+chromadb
+pypdf
+sentence-transformers
+requests
+groq
